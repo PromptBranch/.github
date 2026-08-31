@@ -14,6 +14,8 @@ Version every change, compare real model runs, and keep the reasoning behind wha
 - **Branch** ideas without losing the path that got you there.
 - **Compare** versions, outputs, latency, cost, and evaluations with evidence.
 - **Stay local-first** with a library you control, plus optional peer-to-peer sync.
+- **Sync devices** directly over your local network—no account or central prompt database.
+- **Share prompts** as immutable, unlisted snapshots through the PromptBranch portal.
 
 Agents can suggest improvements. People approve them.
 
