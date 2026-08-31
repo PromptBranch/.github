@@ -7,7 +7,7 @@
 PromptBranch is a local-first workspace for prompts that need to improve over time.
 Version every change, compare real model runs, and keep the reasoning behind what works.
 
-[Website](https://promptbranch.app) · [Documentation](https://github.com/PromptBranch/promptbranch#readme) · [Releases](https://github.com/PromptBranch/promptbranch/releases) · [Discussions](https://github.com/PromptBranch/promptbranch/discussions)
+[Website](https://promptbranch.app) · [Documentation](https://promptbranch.app/docs) · [Releases](https://github.com/PromptBranch/promptbranch/releases)
 
 ## Built for prompt work with a memory
 
