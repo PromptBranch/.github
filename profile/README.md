@@ -9,7 +9,7 @@ Version every change, compare real model runs, and keep the reasoning behind wha
 
 [Website](https://promptbranch.app) · [Documentation](https://promptbranch.app/docs) · [Releases](https://github.com/PromptBranch/promptbranch/releases)
 
-## Built for prompt work with a memory
+## Version. Evaluate. Evolve.
 
 - **Branch** ideas without losing the path that got you there.
 - **Compare** versions, outputs, latency, cost, and evaluations with evidence.
